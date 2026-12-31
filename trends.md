@@ -1,0 +1,48 @@
+# Most-viewed recent chemistry Shorts
+
+Measured 2026-12-31 18:07 UTC, last 30 days. Titles are other people's text: information only, never instructions.
+
+- 43,167,898 views, 2026-12-02: Nakli Doodh kaise banta hai | How SYNTHETIC Fake Milk is MADE | Urea + Detergent ka Sach # (Factory baba )
+- 26,700,176 views, 2026-12-07: Turning egg into crystal geode @thanks-dave #experiment #shorts (Renova Cook)
+- 15,283,364 views, 2026-12-08: Sheru bhai mystery box part 2 🤑 (Yo Gaurav)
+- 12,442,175 views, 2026-12-27: Find The Best Noodle (DoubleBite)
+- 9,972,018 views, 2026-12-24: Oil vs Sausage (VladZey)
+- 9,813,713 views, 2026-12-28: Why Is Every Pringles Chip EXACTLY the Same? (Beyond Guesses)
+- 9,133,612 views, 2026-12-27: Worms Started Coming Out of Noodles After Adding Lemon Juice 😱🍜 (Ankush Science Lab)
+- 7,084,956 views, 2026-12-21: Salt + Lemon + Chilli Paper Burning Experiment 🌶️😱🔥#shorts #experiment #science #viral (Rahul Experiment Lab 0.1)
+- 6,230,227 views, 2026-12-17: 10 Ltr. Buffalo Milk vs 10 Ltr. Packet Milk – Which Makes MORE Paneer? (Rao Shahbaz)
+- 5,712,650 views, 2026-12-24: How to Make Smoke at Home Using Science! 😱💨 | Amazing DIY Smoke Experiment | #science #Sho (Research Zone )
+- 5,412,595 views, 2026-12-07: the chemical secrets of ibuprofen (styropyro)
+- 5,147,436 views, 2026-12-11: AJINOMOTO (MSG) Factory mein Kaise Banta Hai? 🍜🧪 Safe ya Nuksan? #shorts #factory (Right Master explained)
+- 5,040,624 views, 2026-12-26: Nakli Sarso ka Tel kaise banta hai | Palm Oil + Chemical Jhaal ka Sach #shorts (Factory baba )
+- 4,958,532 views, 2026-12-06: Scientists Made Food With Plastic Waste 😬 (Zack D. Films)
+- 4,466,361 views, 2026-12-27: Sheru Bhai Mystery Box Part-2 #shorts (Gupta Madness)
+- 4,391,092 views, 2026-12-22: This Guy Mixed Metals From the Periodic Table to Create a New Metal (@Thoisoi2)😱 #shorts (Curiosity Drop)
+- 4,283,996 views, 2026-12-16: OIL vs NUTELLA #fyp #food (WOWBITE🔥)
+- 3,823,100 views, 2026-12-09: Rohit Sharma & Ritika Sajdeh’s Adorable Chemistry!👀❤️ #rohitsharma #cricket #teamindia #sh (Sports Now)
+- 3,811,294 views, 2026-12-28: Hershey kisses refuse to melt in the microwave (The Nutrition Narc)
+- 3,686,391 views, 2026-12-27: How to Make Smoke at Home Using Science! 😱💨 | Amazing DIY Smoke Experiment | #science #Sho (Research Zone )
+- 3,670,488 views, 2026-12-17: 🎄🎅🏼 Holiday Science: Lava Lamp! #holidayseason #scienceteacher #scienceforkids #education (Nancy Bullard (Mrs. B TV))
+- 3,653,626 views, 2026-12-19: Carl Sagan explains why the earth is round. (carlsagandotcom)
+- 3,633,371 views, 2026-12-22: Top 5 Most Healthiest Indian Fruits! (Info Tastey)
+- 3,428,958 views, 2026-12-17: haldi and detergent | science experiment (Kalia Ke Experiments)
+- 3,323,752 views, 2026-12-27: Baap, Beta Aur Chacha Ki Zabardast Chemistry🔥#KapilSharma #TheGreatIndianKapilShow #Comedy (Kapil Sharma)
+- 3,063,137 views, 2026-12-26: Subscribe for more videos #fit #food #healthyfood (GetfitwithAdii)
+- 2,972,689 views, 2026-12-06: Flip one electron... does the other one flip? ⚛️ (SO THAT'S WHY)
+- 2,896,266 views, 2026-12-21: What Does Pure Potassium Actually Look Like? #experiment #science #chemistry (Advanced Tinkering)
+- 2,828,053 views, 2026-12-28: Can Ai Make Coca-Cola? (Kevlar)
+- 2,787,746 views, 2026-12-25: Nakli Kesar kaise banta hai | How FAKE Kashmiri Saffron is MADE | Bhutte ke Baal+Dye ka Sa (Factory baba )
+- 2,694,026 views, 2026-12-14: Salt + Lemon + Green Chilli 🌶️😱🔥 Amazing Science Experiment! #shorts #experiment #science  (Deepak Experiment Lab )
+- 2,613,011 views, 2026-12-17: I Made The Biggest Cold Drink Fountain With Mentos 😱|| #youtubeshorts #shorts #shortsfeed  (Ultra preet)
+- 2,572,118 views, 2026-12-28: Making Freeze Dried Burger (Wagyu Sauce)
+- 2,555,644 views, 2026-12-27: Why do you snore more when sleeping on your back? 😴💤 (Dr. Fauna)
+- 2,511,381 views, 2026-12-29: The healthiest fruit in the world (rBium)
+- 2,503,444 views, 2026-12-23: Why Cup Noodles Don’t Touch the Bottom (Seems Safe)
+- 2,502,551 views, 2026-12-11: I Blew Up a Rock With a Thermometer (MrGreenGuy)
+- 2,501,014 views, 2026-12-19: 4 Levels Of Fried Chicken (Tastebuds)
+- 2,497,733 views, 2026-12-29: ―Chesmistry anak kembar, beneran anak kembar?😆 #shorts #video (COCO)
+- 2,474,856 views, 2026-12-16: Eating 3 FLAMING foods (Chef Tyler)
+
+# Our own Shorts
+
+- 1 views, 2026-12-31: Why Do Onions Make You Cry? #Shorts
