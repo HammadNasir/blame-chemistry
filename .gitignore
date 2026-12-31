@@ -1,0 +1,8 @@
+*.wav
+*.mp4
+sheet.png
+node_modules/
+.venv/
+models/
+__pycache__/
+package-lock.json

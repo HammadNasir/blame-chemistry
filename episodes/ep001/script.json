@@ -1,0 +1,83 @@
+{
+ "topic": "Why onions make you cry",
+ "title": "Why Do Onions Make You Cry? #Shorts",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "lines": [
+  {
+   "id": "a1",
+   "say": "This onion didn't break your heart. So why are you crying?",
+   "show": "This onion|didn't break|your *heart.*|So *why* are|you *crying?*"
+  },
+  {
+   "id": "a2",
+   "say": "Blame chemistry!",
+   "show": "*Blame chemistry!*"
+  },
+  {
+   "id": "b1",
+   "say": "Here's the weird part. A whole onion doesn't even have the chemical that makes you cry!",
+   "show": "Here's the|*weird* part.|A *whole* onion|doesn't even have|the *chemical*|that makes you cry!"
+  },
+  {
+   "id": "b2",
+   "say": "It only appears when a knife cuts through!",
+   "show": "It *only* appears|when a *knife*|cuts through!"
+  },
+  {
+   "id": "c1",
+   "say": "Inside every onion cell, enzymes and sulfur chemicals live in separate rooms.",
+   "show": "Inside every|onion *cell,*|*enzymes* and|*sulfur* chemicals|live in|*separate* rooms."
+  },
+  {
+   "id": "c2",
+   "say": "Then your knife breaks the wall, and they mix!",
+   "show": "Then your knife|breaks the *wall,*|and they *mix!*"
+  },
+  {
+   "id": "d1",
+   "say": "Boom! A brand new chemical is born.",
+   "show": "*Boom!*|A *brand new*|chemical is born."
+  },
+  {
+   "id": "d2",
+   "say": "Scientists think it's the onion's defense, so nothing eats it!",
+   "show": "Scientists think|it's the onion's|*defense,*|so *nothing* eats it!"
+  },
+  {
+   "id": "e1",
+   "say": "And with every cut, the onion sprays tiny drops of juice,",
+   "show": "And with every *cut,*|the onion *sprays*|tiny drops of juice,"
+  },
+  {
+   "id": "e2",
+   "say": "at up to forty meters per second. That's faster than highway traffic!",
+   "show": "at up to|*40 meters* per second.|That's *faster* than|highway traffic!"
+  },
+  {
+   "id": "f1",
+   "say": "The chemical stings your eyes, and your brain hits the alarm!",
+   "show": "The chemical|*stings* your eyes,|and your brain|hits the *alarm!*"
+  },
+  {
+   "id": "f2",
+   "say": "So your eyes make tears, to wash it all away.",
+   "show": "So your eyes|make *tears,*|to *wash* it all away."
+  },
+  {
+   "id": "g1",
+   "say": "Want fewer tears? Use a sharp knife, and cut slowly.",
+   "show": "Want *fewer* tears?|Use a *sharp* knife,|and cut *slowly.*"
+  },
+  {
+   "id": "g2",
+   "say": "Less spray, less crying!",
+   "show": "*Less* spray,|*less* crying!"
+  },
+  {
+   "id": "end",
+   "say": "For more everyday mysteries, follow Blame Chemistry!",
+   "show": "For more everyday|mysteries,|*follow*|*Blame Chemistry!*"
+  }
+ ]
+}
