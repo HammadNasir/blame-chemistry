@@ -1,0 +1,27 @@
+name: Check logins
+on:
+  push:
+    paths: ['tools/check-request.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test the logins
+        env:
+          IG_USERNAME: ${{ vars.IG_USERNAME }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+        run: python3 tools/post.py check
+      - run: |
+          git config user.name "Blame Chemistry" && git config user.email "blame-chemistry@users.noreply.github.com"
+          git add check.md && git commit -m "Login check" && git pull --rebase origin main && git push

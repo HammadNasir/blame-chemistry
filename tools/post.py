@@ -2,6 +2,7 @@
 
     python tools/post.py next      prints the episode folder that is due (or nothing)
     python tools/post.py post      posts episodes/epNNN/reel.mp4
+    python tools/post.py check     tests the saved logins without posting anything, and writes check.md
     python tools/post.py trends    writes trends.md: the most-viewed recent chemistry Shorts
 
 Logins come from the repository's encrypted secrets, go only to Meta, Google and Gmail, and are never printed.
@@ -232,10 +233,33 @@ def trends():
     (ROOT / "trends.md").write_text("\n".join(out) + "\n", encoding="utf-8"); print(f"trends.md written, {len(rows)} videos")
 
 
+def check():
+    """Read-only. check.md holds only yes/no answers and public names, because the repository is public."""
+    out = ["# Login check", f"{NOW():%Y-%m-%d %H:%M} UTC. Nothing was posted.", ""] + [f"- {k}: {'saved' if SEC[k] else 'MISSING'}" for k in SECRET_NAMES] + [""]
+    want = os.environ.get("IG_USERNAME", "").lstrip("@").strip()
+    def ig_test():
+        if not SEC["IG_TOKEN"] or not want: raise Problem("NOT CONNECTED")
+        uid = ig_account(want); ig("GET", f"{uid}/content_publishing_limit?fields=quota_usage"); return f"works for @{want}"
+    def yt_test():
+        ch = yt("channels", yt_access(), part="snippet", mine="true")
+        if not ch: raise Problem("no channel on that Google account")
+        return f"works for the channel {ch[0]['snippet']['title']}"
+    def mail_test():
+        if not all(SEC[k] for k in ("GMAIL_USER", "GMAIL_APP_PASSWORD", "EMAIL_TO")): raise Problem("NOT CONNECTED")
+        with smtplib.SMTP("smtp.gmail.com", 587, timeout=60) as s: s.starttls(); s.login(SEC["GMAIL_USER"], re.sub(r"\s", "", SEC["GMAIL_APP_PASSWORD"]))
+        return "works"
+    for name, fn in (("Instagram", ig_test), ("YouTube", yt_test), ("Email", mail_test)):
+        try: out.append(f"- {name}: {fn()}")
+        except Problem as e: out.append(f"- {name}: PROBLEM: {clean(str(e))}")
+        except Exception as e: out.append(f"- {name}: PROBLEM: {type(e).__name__}")
+    (ROOT / "check.md").write_text("\n".join(out) + "\n", encoding="utf-8")
+
+
 if __name__ == "__main__":
     what = sys.argv[1]
     if what == "next": e = due(); print(f"episodes/{e.name}" if e and (e / "ready.json").exists() else "")
     elif what == "post": post()
+    elif what == "check": check()
     elif what == "trends":
         try: trends()
         except Problem as e: print(f"No trends today: {clean(str(e))}")
