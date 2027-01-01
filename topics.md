@@ -17,15 +17,15 @@ Pattern: a familiar object + one surprising change + a short plain title. School
 9. Why chilies burn but mint feels cold
 10. Why does bread smell so good?
 11. You can see strawberry DNA with your own eyes
-12. What gives fireworks their colors?
-13. That swimming pool smell isn't what you think
-14. Why does rain have a smell?
-15. How a glow stick makes cold light
-16. Why cola and mint candy erupt
-17. Why eggs go from clear to white
-18. Why silver turns black and gold doesn't
-19. Why one ripe banana ripens the rest
-20. How soap grabs grease
+12. That swimming pool smell isn't what you think
+13. Why does rain have a smell?
+14. How a glow stick makes cold light
+15. Why cola and mint candy erupt
+16. Why eggs go from clear to white
+17. Why silver turns black and gold doesn't
+18. Why one ripe banana ripens the rest
+19. How soap grabs grease
 
 ## Done
 - (ep001) Why onions make you cry - first episode
+- (ep002) What gives fireworks their colors - New Year's Day

@@ -1,0 +1,83 @@
+{
+ "topic": "What gives fireworks their colors",
+ "title": "What Gives Fireworks Their Colors? #Shorts",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "lines": [
+  {
+   "id": "a1",
+   "say": "There's no paint in fireworks. So who colors them in?",
+   "show": "There's *no paint*|in *fireworks.*|So *who* colors|them in?"
+  },
+  {
+   "id": "a2",
+   "say": "Blame chemistry!",
+   "show": "*Blame chemistry!*"
+  },
+  {
+   "id": "b1",
+   "say": "A firework shell is packed with little pellets, called stars.",
+   "show": "A firework shell|is packed with|little *pellets,*|called *stars.*"
+  },
+  {
+   "id": "b2",
+   "say": "The secret ingredient? Metals!",
+   "show": "The *secret*|ingredient?|*Metals!*"
+  },
+  {
+   "id": "c1",
+   "say": "One metal glows red.",
+   "show": "One metal|glows *red.*"
+  },
+  {
+   "id": "c2",
+   "say": "Another glows green.",
+   "show": "Another|glows *green.*"
+  },
+  {
+   "id": "c3",
+   "say": "And sodium, the one in table salt, glows yellow!",
+   "show": "And *sodium,*|the one in|*table salt,*|glows *yellow!*"
+  },
+  {
+   "id": "d1",
+   "say": "Here's how. Heat kicks tiny electrons up to a higher level.",
+   "show": "Here's *how.*|*Heat* kicks|tiny *electrons*|up to a|*higher* level."
+  },
+  {
+   "id": "d2",
+   "say": "When they fall back, that energy comes out as light!",
+   "show": "When they|*fall* back,|that *energy*|comes out|as *light!*"
+  },
+  {
+   "id": "d3",
+   "say": "Different metal, different color!",
+   "show": "*Different* metal,|*different* color!"
+  },
+  {
+   "id": "e1",
+   "say": "One of the hardest colors? Blue!",
+   "show": "One of the|*hardest* colors?|*Blue!*"
+  },
+  {
+   "id": "e2",
+   "say": "It needs copper. But if it gets too hot, the copper compound breaks apart, and the blue washes out.",
+   "show": "It needs *copper.*|But if it gets|*too hot,*|the copper compound|*breaks* apart,|and the *blue*|washes out."
+  },
+  {
+   "id": "f1",
+   "say": "At the next show, look for a deep, bright blue.",
+   "show": "At the next|*show,*|look for a|*deep,*|bright *blue.*"
+  },
+  {
+   "id": "f2",
+   "say": "That's seriously good chemistry!",
+   "show": "That's *seriously*|good chemistry!"
+  },
+  {
+   "id": "end",
+   "say": "For more everyday mysteries, follow Blame Chemistry!",
+   "show": "For more everyday|mysteries,|*follow*|*Blame Chemistry!*"
+  }
+ ]
+}
