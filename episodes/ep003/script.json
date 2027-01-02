@@ -1,0 +1,22 @@
+{
+ "topic": "Does boiling water make clear ice",
+ "title": "Does Boiling Water Make Clear Ice? #Shorts",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "lines": [
+  {"id": "a1", "say": "Boiled water makes crystal clear ice. True or false?", "show": "*Boiled* water|makes *crystal*|*clear* ice.|*True* or *false?*"},
+  {"id": "a2", "say": "Mostly false. Blame chemistry!", "show": "Mostly *false.*|*Blame chemistry!*"},
+  {"id": "b1", "say": "Boiling drives out some air. It helps a little,", "show": "Boiling drives|out some *air.*|It helps *a little,*"},
+  {"id": "b2", "say": "but the middle still turns cloudy!", "show": "but the *middle*|still turns *cloudy!*"},
+  {"id": "c1", "say": "Why? Ice cubes freeze from the outside in.", "show": "*Why?*|Ice cubes freeze|from the|*outside in.*"},
+  {"id": "d1", "say": "Freezing water locks into a neat pattern,", "show": "Freezing water|*locks* into|a neat *pattern,*"},
+  {"id": "d2", "say": "and pushes air and minerals away.", "show": "and *pushes* air|and *minerals* away."},
+  {"id": "e1", "say": "They get trapped in the last spot to freeze. The center!", "show": "They get *trapped*|in the *last* spot|to freeze.|The *center!*"},
+  {"id": "e2", "say": "That cloud is mostly tiny bubbles!", "show": "That *cloud*|is mostly|tiny *bubbles!*"},
+  {"id": "f1", "say": "The real trick is direction.", "show": "The real trick|is *direction.*"},
+  {"id": "f2", "say": "Fill a small cooler with water, leave the lid off, and freeze it.", "show": "Fill a small|*cooler* with water,|leave the *lid off,*|and *freeze* it."},
+  {"id": "f3", "say": "Now the ice grows from the top down.", "show": "Now the ice|grows from the|*top down.*"},
+  {"id": "g1", "say": "Lift it out before the bottom freezes. Clear as glass!", "show": "Lift it *out*|before the *bottom*|freezes.|*Clear* as *glass!*"},
+  {"id": "end", "say": "For more everyday mysteries, follow Blame Chemistry!", "show": "For more everyday|mysteries,|*follow*|*Blame Chemistry!*"}
+ ]
+}
